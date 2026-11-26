@@ -1,0 +1,53 @@
+skills/antom-channel-integration/assets/workbench/brand/NOTICE.md
+  s_614866bf7fd6e0::t_5e196e7312a171 1-5
+skills/antom-channel-integration/assets/workbench/brand/antom-logo.svg
+  s_614866bf7fd6e0::t_d76a0e32bc43af 1-28
+skills/antom-channel-integration/assets/workbench/brand/antom-mark.svg
+  s_614866bf7fd6e0::t_7aa382cc61ad50 1-24
+skills/antom-channel-integration/assets/workbench/fonts/NOTICE.md
+  s_614866bf7fd6e0::t_99da5455a8a6b5 1-14
+skills/antom-channel-integration/assets/workbench/fonts/OFL.txt
+  s_614866bf7fd6e0::t_454e846b4645fc 1-88
+skills/antom-channel-integration/assets/workbench/index.html
+  s_614866bf7fd6e0::t_9c59de0d5c2934 1-27
+skills/antom-channel-integration/scripts/checkout-request-id.test.mjs
+  s_cddc53dc80e0a2::t_c34fa9162f8eda 1-41
+skills/antom-channel-integration/scripts/workbench-delivery.test.mjs
+  s_614866bf7fd6e0::t_235a8bf82963e1 1-134
+skills/antom-channel-integration/scripts/workbench-jar-fixtures.mjs
+  s_614866bf7fd6e0::t_e989a0a4d54110 1-73
+skills/antom-channel-integration/scripts/workbench-mapping-import.mjs
+  s_614866bf7fd6e0::t_b7a376d28c4c8c 1-502
+skills/antom-channel-integration/scripts/workbench-mapping-import.test.mjs
+  s_614866bf7fd6e0::t_23914c9a96aef2 1-149
+skills/antom-channel-integration/scripts/workbench-mapping-recommend.mjs
+  s_614866bf7fd6e0::t_b7e6ff7d75d7c1 1-8
+skills/antom-channel-integration/scripts/workbench-pom.mjs
+  s_614866bf7fd6e0::t_4c03a9d19c7aa0 1-134
+skills/antom-channel-integration/scripts/workbench-sdk.mjs
+  s_614866bf7fd6e0::t_1676d324531c16 1-11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "085073a08db2bbdcd58a45d612983bc6d4bcbb1f",
+  "prompts": {},
+  "sessions": {
+    "s_614866bf7fd6e0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0fa6c-d08a-7ed1-a395-ee1b9683933b",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "曦寒 <hegaoyun.hgy@ant-intl.com>"
+    },
+    "s_cddc53dc80e0a2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0d679-0f0d-77b2-ba53-024f40d0f74a",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "曦寒 <hegaoyun.hgy@ant-intl.com>"
+    }
+  }
+}
