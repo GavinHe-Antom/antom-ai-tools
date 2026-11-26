@@ -1,0 +1,160 @@
+README.md
+  h_592d66474712d9 220,236,245,331
+skills/antom-channel-integration/SKILL.md
+  h_592d66474712d9 29,72,84
+skills/antom-channel-integration/assets/workbench/app.mjs
+  h_592d66474712d9 787
+skills/antom-channel-integration/assets/workbench/scope-options.mjs
+  h_592d66474712d9 7
+skills/antom-channel-integration/references/TESTING.md
+  h_592d66474712d9 35
+skills/antom-channel-integration/references/baseline-scaffold.md
+  h_592d66474712d9 17
+skills/antom-channel-integration/references/guide/01-system-and-boundaries.md
+  h_592d66474712d9 41
+skills/antom-channel-integration/references/guide/02-flows.md
+  h_592d66474712d9 71
+skills/antom-channel-integration/references/guide/03-start-and-tailor.md
+  h_592d66474712d9 10,25
+skills/antom-channel-integration/references/guide/06-routing-and-http.md
+  h_592d66474712d9 14,136
+skills/antom-channel-integration/references/guide/07-notifications-and-callbacks.md
+  h_592d66474712d9 10,15,22,24
+skills/antom-channel-integration/references/guide/08-testing-and-delivery.md
+  h_592d66474712d9 35
+skills/antom-channel-integration/references/guide/11-current-limits.md
+  h_592d66474712d9 7,12,15,21
+skills/antom-channel-integration/references/guide/12-evidence-and-maintenance.md
+  h_592d66474712d9 5-7,9,13,31,43
+skills/antom-channel-integration/references/guide/README.md
+  h_592d66474712d9 7-10
+skills/antom-channel-integration/references/guide/reference/contracts.json
+  h_592d66474712d9 23,27,34,38-39,42,266-267,269-270,274-275,1161-1176,1284,1392-1407,1487,4042-4048,4059,6523,6673,6710,9228,9238-9239
+skills/antom-channel-integration/references/guide/reference/enums.md
+  h_592d66474712d9 3,68
+skills/antom-channel-integration/references/guide/reference/http.md
+  h_592d66474712d9 168
+skills/antom-channel-integration/references/guide/reference/models/IpayGatewayService.md
+  h_592d66474712d9 19
+skills/antom-channel-integration/references/guide/reference/models/NotificationService.md
+  h_592d66474712d9 20
+skills/antom-channel-integration/references/guide/reference/models/NotifyFacade.md
+  h_592d66474712d9 20
+skills/antom-channel-integration/references/guide/reference/models/NotifyType.md
+  h_592d66474712d9 25
+skills/antom-channel-integration/references/guide/reference/models/README.md
+  h_592d66474712d9 3
+skills/antom-channel-integration/references/guide/reference/models/UnifiedNotificationHandler.md
+  h_592d66474712d9 18
+skills/antom-channel-integration/references/guide/reference/payment-field-notes.json
+  h_592d66474712d9 4-6,662-663
+skills/antom-channel-integration/references/guide/reference/refund-field-notes.json
+  h_592d66474712d9 4-6,306-307
+skills/antom-channel-integration/references/guide/reference/spi/README.md
+  h_592d66474712d9 3,22,52-53
+skills/antom-channel-integration/references/guide/reference/spi/applyToken.md
+  h_592d66474712d9 9
+skills/antom-channel-integration/references/guide/reference/spi/authorize.md
+  h_592d66474712d9 9
+skills/antom-channel-integration/references/guide/reference/spi/consult.md
+  h_592d66474712d9 9
+skills/antom-channel-integration/references/guide/reference/spi/initPayment.md
+  h_592d66474712d9 9
+skills/antom-channel-integration/references/guide/reference/spi/notifyDispute.md
+  h_592d66474712d9 9
+skills/antom-channel-integration/references/guide/reference/spi/notifyOnlineBankPayment.md
+  h_592d66474712d9 11,14,48,50
+skills/antom-channel-integration/references/guide/reference/spi/notifyVaulting.md
+  h_592d66474712d9 9
+skills/antom-channel-integration/references/guide/reference/spi/revoke.md
+  h_592d66474712d9 9
+skills/antom-channel-integration/references/guide/reference/vault-dispute-field-notes.json
+  h_592d66474712d9 2-3,95
+skills/antom-channel-integration/references/maintainer-validation.md
+  h_592d66474712d9 26
+skills/antom-channel-integration/references/project-generation.md
+  h_592d66474712d9 8,39,56,62,124,137,142
+skills/antom-channel-integration/references/workbench.md
+  h_592d66474712d9 22,119,123
+skills/antom-channel-integration/scripts/aci-cli/DISTRIBUTION.md
+  h_592d66474712d9 7,9,20
+skills/antom-channel-integration/scripts/aci-cli/README.md
+  h_592d66474712d9 22,29-30,35,109,112,145,261
+skills/antom-channel-integration/scripts/aci-cli/THIRD-PARTY-NOTICES.md
+  h_592d66474712d9 16
+skills/antom-channel-integration/scripts/aci-cli/examples/non-card.json
+  h_592d66474712d9 8
+skills/antom-channel-integration/scripts/aci-cli/scripts/verify-distribution.mjs
+  h_592d66474712d9 32,38,58-59
+skills/antom-channel-integration/scripts/aci-cli/scripts/verify-generated.mjs
+  h_592d66474712d9 14-15,27-28,85,136,144
+skills/antom-channel-integration/scripts/aci-cli/sdk/common-sdk-1.5.5.pom
+  h_592d66474712d9 7
+skills/antom-channel-integration/scripts/aci-cli/src/assembly/distribution.xml
+  h_592d66474712d9 15-16,19-20
+skills/antom-channel-integration/scripts/aci-cli/src/main/java/com/antom/aci/cli/AciCli.java
+  h_592d66474712d9 19
+skills/antom-channel-integration/scripts/aci-cli/src/main/java/com/antom/aci/cli/AdapterSpec.java
+  h_592d66474712d9 25
+skills/antom-channel-integration/scripts/aci-cli/src/main/java/com/antom/aci/cli/Capability.java
+  h_592d66474712d9 7,19
+skills/antom-channel-integration/scripts/aci-cli/src/main/java/com/antom/aci/cli/InteractivePrompts.java
+  h_592d66474712d9 62-63
+skills/antom-channel-integration/scripts/aci-cli/src/main/java/com/antom/aci/cli/ProjectGenerator.java
+  h_592d66474712d9 70,90-91,260-261
+skills/antom-channel-integration/scripts/aci-cli/src/main/java/com/antom/aci/cli/SdkBundle.java
+  h_592d66474712d9 21,58,100,113-114
+skills/antom-channel-integration/scripts/aci-cli/src/main/java/com/antom/aci/cli/SdkDefaults.java
+  h_592d66474712d9 23-24,26
+skills/antom-channel-integration/scripts/aci-cli/src/main/java/com/antom/aci/cli/SpecValidator.java
+  h_592d66474712d9 24-25,37
+skills/antom-channel-integration/scripts/aci-cli/src/main/resources/platform-dependencies.json
+  h_592d66474712d9 2
+skills/antom-channel-integration/scripts/aci-cli/src/main/resources/templates/README.md.ftl
+  h_592d66474712d9 125-128,134,199
+skills/antom-channel-integration/scripts/aci-cli/src/main/resources/templates/base/model/ChannelOperation.java.ftl
+  h_592d66474712d9 19
+skills/antom-channel-integration/scripts/aci-cli/src/main/resources/templates/notification.java.ftl
+  h_592d66474712d9 15-17,22-24
+skills/antom-channel-integration/scripts/aci-cli/src/main/resources/templates/pom.xml.ftl
+  h_592d66474712d9 19
+skills/antom-channel-integration/scripts/aci-cli/src/main/resources/templates/spi.java.ftl
+  h_592d66474712d9 22-24,53
+skills/antom-channel-integration/scripts/aci-cli/src/main/resources/templates/template-runtime-test.java.ftl
+  h_592d66474712d9 285,296,300,306
+skills/antom-channel-integration/scripts/aci-cli/src/test/java/com/antom/aci/cli/DependencyAuditTest.java
+  h_592d66474712d9 28-29,126,130
+skills/antom-channel-integration/scripts/aci-cli/src/test/java/com/antom/aci/cli/GeneratorTest.java
+  h_592d66474712d9 108,129,150-169,185,267,304-305,312,316,339-340,701,720
+skills/antom-channel-integration/scripts/aci-cli/src/test/java/com/antom/aci/cli/Payment154CapabilitiesTest.java
+  h_592d66474712d9 140,157-158
+skills/antom-channel-integration/scripts/aci-cli/src/test/java/com/antom/aci/cli/SecurityFeaturesTest.java
+  h_592d66474712d9 118,148,275,284
+skills/antom-channel-integration/scripts/aci-cli/src/test/java/com/antom/aci/cli/TemplateContractTest.java
+  h_592d66474712d9 120,130
+skills/antom-channel-integration/scripts/aci-cli/src/test/java/com/antom/aci/cli/VaultDisputeCapabilitiesTest.java
+  h_592d66474712d9 94,127,132
+skills/antom-channel-integration/scripts/aci-workbench.test.mjs
+  h_592d66474712d9 2121
+skills/antom-channel-integration/scripts/check-content.mjs
+  h_592d66474712d9 100
+skills/antom-channel-integration/scripts/check-content.test.mjs
+  h_592d66474712d9 14-15,44
+skills/antom-channel-integration/scripts/workbench-contracts.test.mjs
+  h_592d66474712d9 8,10,14,40-41,78
+skills/antom-channel-integration/scripts/workbench-implementation.mjs
+  h_592d66474712d9 49-50
+skills/antom-channel-integration/scripts/workbench-model.test.mjs
+  h_592d66474712d9 1,243-257
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "5a4f6f58bd96c9af77e6e1846f15dfe8a50cd5bd",
+  "prompts": {},
+  "humans": {
+    "h_592d66474712d9": {
+      "author": "曦寒 <hegaoyun.hgy@ant-intl.com>"
+    }
+  }
+}
