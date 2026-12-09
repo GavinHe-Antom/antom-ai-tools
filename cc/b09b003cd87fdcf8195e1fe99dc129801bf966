@@ -1,0 +1,19 @@
+skills/antom-channel-integration/scripts/aci-workbench-internal.mjs
+  s_614866bf7fd6e0::t_71c832aa7f421f 1-57
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ccb09b003cd87fdcf8195e1fe99dc129801bf966",
+  "prompts": {},
+  "sessions": {
+    "s_614866bf7fd6e0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0fa6c-d08a-7ed1-a395-ee1b9683933b",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "曦寒 <hegaoyun.hgy@ant-intl.com>"
+    }
+  }
+}
