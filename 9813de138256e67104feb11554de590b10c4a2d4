@@ -1,0 +1,108 @@
+providers/claude/plugin/skills/antom-channel-integration/SKILL.md
+  h_592d66474712d9 3,73
+providers/claude/plugin/skills/antom-channel-integration/assets/workbench/app.mjs
+  h_592d66474712d9 3,43-48,237,241,288-301,303-304,308-315,577-584,594,598-601,2282-2287,2323-2324,2659-2660,2662,2664-2672,2683
+providers/claude/plugin/skills/antom-channel-integration/assets/workbench/billing-format.json
+  h_592d66474712d9 1-1067
+providers/claude/plugin/skills/antom-channel-integration/assets/workbench/billing-format.mjs
+  h_592d66474712d9 1-27
+providers/claude/plugin/skills/antom-channel-integration/assets/workbench/i18n-shell.mjs
+  h_592d66474712d9 23-24
+providers/claude/plugin/skills/antom-channel-integration/assets/workbench/styles.css
+  h_592d66474712d9 275-283
+providers/claude/plugin/skills/antom-channel-integration/references/guide/README.md
+  h_592d66474712d9 26
+providers/claude/plugin/skills/antom-channel-integration/references/guide/settlement-file.md
+  h_592d66474712d9 1-25
+providers/claude/plugin/skills/antom-channel-integration/references/workbench.md
+  h_592d66474712d9 31
+providers/claude/plugin/skills/antom-channel-integration/scripts/aci-workbench.mjs
+  h_592d66474712d9 35,37
+providers/claude/plugin/skills/antom-channel-integration/scripts/aci-workbench.test.mjs
+  h_592d66474712d9 2007-2019
+providers/claude/plugin/skills/antom-channel-integration/scripts/workbench-routing-ui.test.mjs
+  h_592d66474712d9 5,9,28,64-88
+providers/codex/plugins/antom-integration/skills/antom-channel-integration/SKILL.md
+  h_592d66474712d9 3,73
+providers/codex/plugins/antom-integration/skills/antom-channel-integration/assets/workbench/app.mjs
+  h_592d66474712d9 3,43-48,237,241,288-301,303-304,308-315,577-584,594,598-601,2282-2287,2323-2324,2659-2660,2662,2664-2672,2683
+providers/codex/plugins/antom-integration/skills/antom-channel-integration/assets/workbench/billing-format.json
+  h_592d66474712d9 1-1067
+providers/codex/plugins/antom-integration/skills/antom-channel-integration/assets/workbench/billing-format.mjs
+  h_592d66474712d9 1-27
+providers/codex/plugins/antom-integration/skills/antom-channel-integration/assets/workbench/i18n-shell.mjs
+  h_592d66474712d9 23-24
+providers/codex/plugins/antom-integration/skills/antom-channel-integration/assets/workbench/styles.css
+  h_592d66474712d9 275-283
+providers/codex/plugins/antom-integration/skills/antom-channel-integration/references/guide/README.md
+  h_592d66474712d9 26
+providers/codex/plugins/antom-integration/skills/antom-channel-integration/references/guide/settlement-file.md
+  h_592d66474712d9 1-25
+providers/codex/plugins/antom-integration/skills/antom-channel-integration/references/workbench.md
+  h_592d66474712d9 31
+providers/codex/plugins/antom-integration/skills/antom-channel-integration/scripts/aci-workbench.mjs
+  h_592d66474712d9 35,37
+providers/codex/plugins/antom-integration/skills/antom-channel-integration/scripts/aci-workbench.test.mjs
+  h_592d66474712d9 2007-2019
+providers/codex/plugins/antom-integration/skills/antom-channel-integration/scripts/workbench-routing-ui.test.mjs
+  h_592d66474712d9 5,9,28,64-88
+providers/cursor/plugin/skills/antom-channel-integration/SKILL.md
+  h_592d66474712d9 3,73
+providers/cursor/plugin/skills/antom-channel-integration/assets/workbench/app.mjs
+  h_592d66474712d9 3,43-48,237,241,288-301,303-304,308-315,577-584,594,598-601,2282-2287,2323-2324,2659-2660,2662,2664-2672,2683
+providers/cursor/plugin/skills/antom-channel-integration/assets/workbench/billing-format.json
+  h_592d66474712d9 1-1067
+providers/cursor/plugin/skills/antom-channel-integration/assets/workbench/billing-format.mjs
+  h_592d66474712d9 1-27
+providers/cursor/plugin/skills/antom-channel-integration/assets/workbench/i18n-shell.mjs
+  h_592d66474712d9 23-24
+providers/cursor/plugin/skills/antom-channel-integration/assets/workbench/styles.css
+  h_592d66474712d9 275-283
+providers/cursor/plugin/skills/antom-channel-integration/references/guide/README.md
+  h_592d66474712d9 26
+providers/cursor/plugin/skills/antom-channel-integration/references/guide/settlement-file.md
+  h_592d66474712d9 1-25
+providers/cursor/plugin/skills/antom-channel-integration/references/workbench.md
+  h_592d66474712d9 31
+providers/cursor/plugin/skills/antom-channel-integration/scripts/aci-workbench.mjs
+  h_592d66474712d9 35,37
+providers/cursor/plugin/skills/antom-channel-integration/scripts/aci-workbench.test.mjs
+  h_592d66474712d9 2007-2019
+providers/cursor/plugin/skills/antom-channel-integration/scripts/workbench-routing-ui.test.mjs
+  h_592d66474712d9 5,9,28,64-88
+skills/antom-channel-integration/SKILL.md
+  h_592d66474712d9 3,73
+skills/antom-channel-integration/assets/workbench/app.mjs
+  h_592d66474712d9 3,43-48,237,241,288-301,303-304,308-315,577-584,594,598-601,2282-2287,2323-2324,2659-2660,2662,2664-2672,2683
+skills/antom-channel-integration/assets/workbench/billing-format.json
+  h_592d66474712d9 1-1067
+skills/antom-channel-integration/assets/workbench/billing-format.mjs
+  h_592d66474712d9 1-27
+skills/antom-channel-integration/assets/workbench/i18n-shell.mjs
+  h_592d66474712d9 23-24
+skills/antom-channel-integration/assets/workbench/styles.css
+  h_592d66474712d9 275-283
+skills/antom-channel-integration/references/guide/README.md
+  h_592d66474712d9 26
+skills/antom-channel-integration/references/guide/settlement-file.md
+  h_592d66474712d9 1-25
+skills/antom-channel-integration/references/workbench.md
+  h_592d66474712d9 31
+skills/antom-channel-integration/scripts/aci-workbench.mjs
+  h_592d66474712d9 35,37
+skills/antom-channel-integration/scripts/aci-workbench.test.mjs
+  h_592d66474712d9 2007-2019
+skills/antom-channel-integration/scripts/workbench-routing-ui.test.mjs
+  h_592d66474712d9 5,9,28,64-88
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9813de138256e67104feb11554de590b10c4a2d4",
+  "prompts": {},
+  "humans": {
+    "h_592d66474712d9": {
+      "author": "曦寒 <hegaoyun.hgy@ant-intl.com>"
+    }
+  }
+}
